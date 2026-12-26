@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Montassar Ayadi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <nav class="barre">
+        <ul>
+            <li><a href="#presentation">Accueil</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#experiences">Expériences</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button type="button" id="btn-theme">Mode sombre</button>
+    </nav>
+
+    <header id="presentation">
+        <img src="images/cb2fa214-308b-4c88-8746-00bf79e48d9c.jpg" alt="Photo de Prénom Nom" width="160" height="160">
+        <div>
+            <h1>Montassar ayadi</h1>
+            <p>Étudiant(e) à l'ESEN La Manouba, passionné(e) par le développement web.
+               Je cherche un stage pour mettre mes compétences en pratique.</p>
+        </div>
+    </header>
+
+    <main>
+        <section id="formation">
+            <h2>Formation</h2>
+            <article class="carte">
+                <h3>Licence (business computing) - ESEN La Manouba</h3>
+                <p>2026 - en cours</p>
+            </article>
+            <article class="carte">
+                <h3>Baccalauréat (informatique)</h3>
+                <p>2025/2026</p>
+            </article>
+        </section>
+
+        <section id="experiences">
+            <h2>SATGE DANS ORANGE TUNISIE</h2>
+            <article class="carte">
+                <h3>Stage (à compléter)</h3>
+                <p>Entreprise, ORANGE.</p>
+            </article>
+        </section>
+
+        <section id="competences">
+            <h2>LE développement web</h2>
+            <button type="button" id="btn-competences">Masquer les compétences</button>
+            <ul class="competences" id="liste-competences">
+                <li>
+                    <label for="niveau-html">HTML</label>
+                    <progress id="niveau-html" max="100" value="80">80 %</progress>
+                </li>
+                <li>
+                    <label for="niveau-css">CSS</label>
+                    <progress id="niveau-css" max="100" value="70">70 %</progress>
+                </li>
+                <li>
+                    <label for="niveau-js">JavaScript</label>
+                    <progress id="niveau-js" max="100" value="60">60 %</progress>
+                </li>
+                <li>
+                    <label for="niveau-git">Git / GitHub</label>
+                    <progress id="niveau-git" max="100" value="50">50 %</progress>
+                </li>
+            </ul>
+        </section>
+
+        <section id="projets">
+            <h2>Projets</h2>
+            <div class="grille">
+                <article class="carte">
+                    <h3><a href="../restaurant/index.html">Restaurant</a></h3>
+                    <p>Site vitrine responsive avec réservation.</p>
+                </article>
+                <article class="carte">
+                    <h3><a href="../todo-list/index.html">To-Do List</a></h3>
+                    <p>Gestion de tâches avec sauvegarde locale.</p>
+                </article>
+                <article class="carte">
+                    <h3><a href="../convertisseur/index.html">Convertisseur</a></h3>
+                    <p>Longueur, masse et température.</p>
+                </article>
+                <article class="carte">
+                    <h3><a href="../pierre-feuille-ciseaux/index.html">Jeu</a></h3>
+                    <p>Pierre, feuille, ciseaux contre l'ordinateur.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>E-mail : ayadimontassar58@gmail.com - Tél : 24331393</p>
+            <form id="form-contact" novalidate>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" autocomplete="name" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" autocomplete="email" required>
+
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" required></textarea>
+
+                <button type="submit">Envoyer</button>
+                <p id="retour-form" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Montassar Ayadi - 2026</p>
+    </footer>
+
+    <a class="lien-haut" href="#presentation">Haut de page</a>
+    <script src="js/script.js"></script>
+</body>
+</html>
