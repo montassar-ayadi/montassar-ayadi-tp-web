@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0 auto;
+    max-width: 34rem;
+    padding: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    color: #1f2933;
+    background-color: #eef1f5;
+}
+
+header {
+    text-align: center;
+}
+
+a {
+    color: #1d4e89;
+}
+
+main {
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+button,
+input,
+select {
+    padding: 0.6rem 0.9rem;
+    border-radius: 0.4rem;
+    font: inherit;
+}
+
+input,
+select {
+    border: 1px solid #7b8794;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: #1d4e89;
+}
+
+button:hover {
+    background-color: #12365f;
+}
+
+main {
+    text-align: center;
+}
+
+.score {
+    font-size: 1.4rem;
+}
+
+.choix {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+}
+
+.choix button {
+    transition: transform 0.2s;
+}
+
+.choix button:hover {
+    transform: scale(1.1);
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+#resultat {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.animation {
+    display: inline-block;
+    animation: apparition 0.4s ease-out;
+}
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+li {
+    text-align: left;
+}
