@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar El Yasmine - Restaurant tunisien</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="entete">
+        <p class="logo">Dar El Yasmine</p>
+        <button type="button" id="btn-menu">&#9776; Menu</button>
+        <nav id="menu">
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#carte">La carte</a></li>
+                <li><a href="#a-propos">À propos</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil" class="accueil">
+            <h1>La cuisine tunisienne comme à la maison</h1>
+            <p>Produits frais, recettes familiales et accueil chaleureux.</p>
+            <a class="bouton" href="#reservation">Réserver une table</a>
+        </section>
+
+        <section id="carte">
+            <h2>La carte</h2>
+            <div class="plats">
+                <article class="plat">
+                    <img src="images/salade.svg" alt="Assiette de salade tunisienne">
+                    <h3>Salade tunisienne</h3>
+                    <p>Tomates, concombres, olives et huile d'olive.</p>
+                    <p class="prix">8,500 DT</p>
+                </article>
+                <article class="plat">
+                    <img src="images/brik.svg" alt="Brik doré avec un quartier de citron">
+                    <h3>Brik à l'œuf</h3>
+                    <p>Feuille croustillante, œuf, thon et persil.</p>
+                    <p class="prix">5,000 DT</p>
+                </article>
+                <article class="plat">
+                    <img src="images/couscous.svg" alt="Assiette de couscous à la viande et aux légumes">
+                    <h3>Couscous à l'agneau</h3>
+                    <p>Semoule, agneau tendre et légumes de saison.</p>
+                    <p class="prix">24,000 DT</p>
+                </article>
+                <article class="plat">
+                    <img src="images/makroudh.svg" alt="Trois losanges de makroudh aux dattes">
+                    <h3>Makroudh</h3>
+                    <p>Semoule, dattes et miel.</p>
+                    <p class="prix">6,000 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="a-propos">
+            <h2>À propos</h2>
+            <p>Dar El Yasmine est un restaurant imaginaire créé pour ce projet. Sa mission :
+               faire découvrir les plats traditionnels tunisiens dans un cadre simple et convivial.</p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réservation</h2>
+            <form id="form-reservation" novalidate>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" autocomplete="name" required>
+                <p class="erreur" id="erreur-nom"></p>
+
+                <label for="date">Date</label>
+                <input type="date" id="date" required>
+                <p class="erreur" id="erreur-date"></p>
+
+                <label for="personnes">Nombre de personnes</label>
+                <input type="number" id="personnes" min="1" max="20" required>
+                <p class="erreur" id="erreur-personnes"></p>
+
+                <button type="submit" class="bouton">Réserver</button>
+                <p id="confirmation" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <h2>Horaires</h2>
+            <p>Mardi - dimanche : 12h - 23h</p>
+            <p>Lundi : fermé</p>
+        </section>
+        <section>
+            <h2>Coordonnées</h2>
+            <address>
+                Rue du Jasmin, Tunis (adresse fictive)<br>
+                E-mail : <a href="mailto:contact@example.com">contact@example.com</a>
+            </address>
+        </section>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

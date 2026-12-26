@@ -1,0 +1,180 @@
+:root {
+    --bordeaux: #7a2618;
+    --creme: #fbf6ee;
+    --texte: #2b211c;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.6;
+    color: var(--texte);
+    background-color: var(--creme);
+}
+
+/* ===== En-tête et menu ===== */
+.entete {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1rem;
+    color: #ffffff;
+    background-color: var(--bordeaux);
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.entete ul {
+    display: flex;
+    gap: 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.entete a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.entete a:hover {
+    text-decoration: underline;
+}
+
+#btn-menu {
+    display: none;
+    padding: 0.4rem 0.8rem;
+    border: 1px solid #ffffff;
+    border-radius: 0.3rem;
+    font: inherit;
+    color: #ffffff;
+    background: transparent;
+}
+
+/* ===== Sections ===== */
+main section {
+    max-width: 65rem;
+    margin: 0 auto;
+    padding: 2.5rem 1rem;
+}
+
+.accueil {
+    text-align: center;
+}
+
+.bouton {
+    display: inline-block;
+    padding: 0.7rem 1.4rem;
+    border: none;
+    border-radius: 0.3rem;
+    font: inherit;
+    text-decoration: none;
+    cursor: pointer;
+    color: #ffffff;
+    background-color: var(--bordeaux);
+}
+
+/* ===== Cartes des plats ===== */
+.plats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1.5rem;
+}
+
+.plat {
+    overflow: hidden;
+    border-radius: 0.6rem;
+    text-align: center;
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.plat:hover {
+    transform: translateY(-0.5rem);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.plat img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.plat h3,
+.plat p {
+    margin: 0.5rem 1rem;
+}
+
+.prix {
+    font-weight: bold;
+    color: var(--bordeaux);
+}
+
+/* ===== Formulaire ===== */
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 25rem;
+}
+
+input {
+    padding: 0.6rem;
+    border: 1px solid #8a7a70;
+    border-radius: 0.3rem;
+    font: inherit;
+}
+
+.erreur {
+    min-height: 1.6rem;
+    margin: 0;
+    color: #b00020;
+}
+
+/* ===== Pied de page ===== */
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 1.5rem 1rem;
+    color: #ffffff;
+    background-color: #2b211c;
+}
+
+footer a {
+    color: #ffd9a0;
+}
+
+/* ===== Mobile : menu hamburger ===== */
+@media (max-width: 40rem) {
+    #btn-menu {
+        display: block;
+    }
+
+    #menu {
+        display: none;
+        width: 100%;
+    }
+
+    #menu.ouvert {
+        display: block;
+    }
+
+    .entete ul {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding-bottom: 1rem;
+    }
+}
